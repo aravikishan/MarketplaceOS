@@ -1,0 +1,103 @@
+{
+    "categories": [
+        {"name": "Electronics", "slug": "electronics", "description": "Smartphones, laptops, gadgets, and accessories", "icon": "", "display_order": 1},
+        {"name": "Books", "slug": "books", "description": "Fiction, non-fiction, technical, and educational books", "icon": "", "display_order": 2},
+        {"name": "Clothing", "slug": "clothing", "description": "Mens, womens, and kids fashion and apparel", "icon": "", "display_order": 3},
+        {"name": "Home & Kitchen", "slug": "home-kitchen", "description": "Home decor, kitchen appliances, and furniture", "icon": "", "display_order": 4},
+        {"name": "Sports", "slug": "sports", "description": "Sports equipment, fitness gear, and outdoor recreation", "icon": "", "display_order": 5},
+        {"name": "Software", "slug": "software", "description": "Productivity tools, developer tools, and digital licenses", "icon": "", "display_order": 6}
+    ],
+    "sellers": [
+        {"name": "Alice Zhang", "store_name": "TechVault", "email": "alice@techvault.io", "description": "Premium tech gadgets and electronics at competitive prices. Fast shipping guaranteed.", "logo_url": "", "rating": 4.7, "total_sales": 1250, "total_revenue": 89750.00},
+        {"name": "Bob Martinez", "store_name": "BookNest", "email": "bob@booknest.co", "description": "Your cozy corner for books of all genres. We curate the best reads for you.", "logo_url": "", "rating": 4.8, "total_sales": 3200, "total_revenue": 64000.00},
+        {"name": "Clara Kim", "store_name": "FashionForward", "email": "clara@fashionfwd.com", "description": "Trendy and affordable fashion for every occasion. Style meets comfort.", "logo_url": "", "rating": 4.5, "total_sales": 2100, "total_revenue": 73500.00},
+        {"name": "David Chen", "store_name": "HomeHaven", "email": "david@homehaven.shop", "description": "Transform your living space with our curated home and kitchen essentials.", "logo_url": "", "rating": 4.6, "total_sales": 890, "total_revenue": 44500.00},
+        {"name": "Emma Wilson", "store_name": "FitGear Pro", "email": "emma@fitgearpro.com", "description": "Professional sports equipment and fitness gear for athletes of all levels.", "logo_url": "", "rating": 4.4, "total_sales": 670, "total_revenue": 33500.00}
+    ],
+    "products": [
+        {"name": "Wireless Bluetooth Earbuds Pro", "slug": "wireless-bluetooth-earbuds-pro", "description": "Premium wireless earbuds with active noise cancellation, 30-hour battery life, and IPX5 water resistance. Crystal clear audio for music and calls.", "price": 79.99, "compare_at_price": 129.99, "sku": "TV-EAR-001", "inventory_count": 150, "image_url": "", "is_featured": true, "rating": 4.6, "review_count": 89, "total_sold": 320, "seller_id": 1, "category_id": 1},
+        {"name": "Ultra-Slim Laptop Stand", "slug": "ultra-slim-laptop-stand", "description": "Ergonomic aluminum laptop stand with adjustable height. Compatible with all laptops up to 17 inches. Improves posture and airflow.", "price": 49.99, "sku": "TV-STD-002", "inventory_count": 75, "image_url": "", "is_featured": false, "rating": 4.3, "review_count": 42, "total_sold": 180, "seller_id": 1, "category_id": 1},
+        {"name": "Mechanical Gaming Keyboard RGB", "slug": "mechanical-gaming-keyboard-rgb", "description": "Full-size mechanical keyboard with Cherry MX Blue switches, per-key RGB lighting, and programmable macros. Built for gamers.", "price": 129.99, "compare_at_price": 179.99, "sku": "TV-KEY-003", "inventory_count": 40, "image_url": "", "is_featured": true, "rating": 4.8, "review_count": 156, "total_sold": 450, "seller_id": 1, "category_id": 1},
+        {"name": "USB-C Hub 7-in-1", "slug": "usb-c-hub-7in1", "description": "Compact USB-C hub with HDMI 4K, USB 3.0 ports, SD card reader, and 100W PD charging. Perfect for modern laptops.", "price": 39.99, "sku": "TV-HUB-004", "inventory_count": 200, "image_url": "", "is_featured": false, "rating": 4.4, "review_count": 67, "total_sold": 290, "seller_id": 1, "category_id": 1},
+        {"name": "The Art of Clean Code", "slug": "art-of-clean-code", "description": "A comprehensive guide to writing maintainable, scalable, and elegant code. Covers design patterns, refactoring, and best practices.", "price": 34.99, "sku": "BN-BK-001", "inventory_count": 500, "image_url": "", "is_featured": true, "rating": 4.9, "review_count": 234, "total_sold": 890, "seller_id": 2, "category_id": 2},
+        {"name": "Data Structures & Algorithms Illustrated", "slug": "dsa-illustrated", "description": "Visual guide to data structures and algorithms with 200+ diagrams, code examples in Python and JavaScript, and practice problems.", "price": 44.99, "compare_at_price": 59.99, "sku": "BN-BK-002", "inventory_count": 300, "image_url": "", "is_featured": true, "rating": 4.7, "review_count": 178, "total_sold": 650, "seller_id": 2, "category_id": 2},
+        {"name": "Modern Web Development Cookbook", "slug": "modern-web-dev-cookbook", "description": "Practical recipes for React, Vue, Node.js, and cloud deployment. 50+ real-world projects with step-by-step instructions.", "price": 39.99, "sku": "BN-BK-003", "inventory_count": 250, "image_url": "", "is_featured": false, "rating": 4.5, "review_count": 92, "total_sold": 340, "seller_id": 2, "category_id": 2},
+        {"name": "Premium Cotton T-Shirt", "slug": "premium-cotton-tshirt", "description": "100% organic cotton t-shirt with a modern slim fit. Available in 12 colors. Pre-shrunk and fade-resistant.", "price": 24.99, "sku": "FF-TSH-001", "inventory_count": 500, "image_url": "", "is_featured": false, "rating": 4.3, "review_count": 56, "total_sold": 780, "seller_id": 3, "category_id": 3},
+        {"name": "Stretch Slim Fit Jeans", "slug": "stretch-slim-fit-jeans", "description": "Comfortable stretch denim with a modern slim fit. Five-pocket styling with reinforced stitching for durability.", "price": 59.99, "compare_at_price": 89.99, "sku": "FF-JNS-002", "inventory_count": 180, "image_url": "", "is_featured": true, "rating": 4.6, "review_count": 134, "total_sold": 560, "seller_id": 3, "category_id": 3},
+        {"name": "Smart Kitchen Scale", "slug": "smart-kitchen-scale", "description": "Precision digital kitchen scale with nutritional data, app connectivity, and a sleek tempered glass surface. Accurate to 0.1g.", "price": 29.99, "sku": "HH-SCL-001", "inventory_count": 120, "image_url": "", "is_featured": false, "rating": 4.4, "review_count": 45, "total_sold": 210, "seller_id": 4, "category_id": 4},
+        {"name": "Bamboo Cutting Board Set", "slug": "bamboo-cutting-board-set", "description": "Set of 3 premium bamboo cutting boards in different sizes. Knife-friendly, antimicrobial, and eco-friendly.", "price": 34.99, "sku": "HH-CUT-002", "inventory_count": 90, "image_url": "", "is_featured": false, "rating": 4.5, "review_count": 38, "total_sold": 145, "seller_id": 4, "category_id": 4},
+        {"name": "Resistance Band Set Pro", "slug": "resistance-band-set-pro", "description": "Complete set of 5 resistance bands with different tensions, door anchor, ankle straps, and carrying bag. Perfect for home workouts.", "price": 24.99, "sku": "FG-BND-001", "inventory_count": 300, "image_url": "", "is_featured": true, "rating": 4.5, "review_count": 87, "total_sold": 420, "seller_id": 5, "category_id": 5},
+        {"name": "Yoga Mat Premium 6mm", "slug": "yoga-mat-premium-6mm", "description": "Extra-thick 6mm yoga mat with alignment lines, non-slip surface, and carrying strap. Made from eco-friendly TPE material.", "price": 39.99, "sku": "FG-MAT-002", "inventory_count": 8, "image_url": "", "is_featured": false, "rating": 4.7, "review_count": 63, "total_sold": 280, "seller_id": 5, "category_id": 5}
+    ],
+    "reviews": [
+        {"product_id": 1, "reviewer_name": "Michael R.", "rating": 5, "title": "Amazing sound quality!", "body": "These earbuds exceeded my expectations. The noise cancellation is top-notch and battery lasts all day.", "is_verified_purchase": true},
+        {"product_id": 1, "reviewer_name": "Sarah L.", "rating": 4, "title": "Great for the price", "body": "Very good earbuds overall. The bass could be slightly better but comfort is excellent.", "is_verified_purchase": true},
+        {"product_id": 3, "reviewer_name": "Jason K.", "rating": 5, "title": "Best keyboard I have ever owned", "body": "The Cherry MX Blue switches feel incredible. RGB lighting is vibrant and customizable.", "is_verified_purchase": true},
+        {"product_id": 3, "reviewer_name": "Amanda P.", "rating": 5, "title": "Perfect for gaming and typing", "body": "Switched from a membrane keyboard and the difference is night and day. Highly recommend!", "is_verified_purchase": true},
+        {"product_id": 5, "reviewer_name": "David W.", "rating": 5, "title": "Must-read for every developer", "body": "This book transformed the way I write code. Clear examples and practical advice throughout.", "is_verified_purchase": true},
+        {"product_id": 5, "reviewer_name": "Lisa M.", "rating": 5, "title": "Comprehensive and well-written", "body": "Covers everything from naming conventions to architectural patterns. Worth every penny.", "is_verified_purchase": true},
+        {"product_id": 5, "reviewer_name": "Tom H.", "rating": 4, "title": "Solid reference", "body": "Great book overall. Some chapters could benefit from more real-world examples.", "is_verified_purchase": false},
+        {"product_id": 6, "reviewer_name": "Rachel S.", "rating": 5, "title": "Visual learning at its best", "body": "The diagrams make complex algorithms easy to understand. My go-to reference now.", "is_verified_purchase": true},
+        {"product_id": 9, "reviewer_name": "Chris B.", "rating": 5, "title": "Perfect fit and comfort", "body": "Best jeans I have bought in years. The stretch material is comfortable all day long.", "is_verified_purchase": true},
+        {"product_id": 12, "reviewer_name": "Nicole F.", "rating": 5, "title": "Great for home workouts", "body": "The different resistance levels let me progressively increase intensity. Very durable bands.", "is_verified_purchase": true}
+    ],
+    "orders": [
+        {
+            "order_number": "MKT-20240115-A1B2C3",
+            "session_id": "demo-session-1",
+            "customer_name": "John Smith",
+            "customer_email": "john.smith@example.com",
+            "shipping_address": "123 Main St, Springfield, IL 62701",
+            "status": "delivered",
+            "subtotal": 164.97,
+            "tax": 13.20,
+            "shipping_cost": 0.0,
+            "total": 178.17,
+            "payment_method": "card",
+            "payment_status": "paid",
+            "items": [
+                {"product_id": 1, "seller_id": 1, "product_name": "Wireless Bluetooth Earbuds Pro", "quantity": 1, "unit_price": 79.99, "line_total": 79.99},
+                {"product_id": 5, "seller_id": 2, "product_name": "The Art of Clean Code", "quantity": 1, "unit_price": 34.99, "line_total": 34.99},
+                {"product_id": 12, "seller_id": 5, "product_name": "Resistance Band Set Pro", "quantity": 2, "unit_price": 24.99, "line_total": 49.98}
+            ]
+        },
+        {
+            "order_number": "MKT-20240218-D4E5F6",
+            "session_id": "demo-session-2",
+            "customer_name": "Emily Johnson",
+            "customer_email": "emily.j@example.com",
+            "shipping_address": "456 Oak Ave, Portland, OR 97201",
+            "status": "shipped",
+            "subtotal": 234.97,
+            "tax": 18.80,
+            "shipping_cost": 0.0,
+            "total": 253.77,
+            "payment_method": "paypal",
+            "payment_status": "paid",
+            "items": [
+                {"product_id": 3, "seller_id": 1, "product_name": "Mechanical Gaming Keyboard RGB", "quantity": 1, "unit_price": 129.99, "line_total": 129.99},
+                {"product_id": 6, "seller_id": 2, "product_name": "Data Structures & Algorithms Illustrated", "quantity": 1, "unit_price": 44.99, "line_total": 44.99},
+                {"product_id": 9, "seller_id": 3, "product_name": "Stretch Slim Fit Jeans", "quantity": 1, "unit_price": 59.99, "line_total": 59.99}
+            ]
+        },
+        {
+            "order_number": "MKT-20240310-G7H8I9",
+            "session_id": "demo-session-3",
+            "customer_name": "Robert Brown",
+            "customer_email": "robert.b@example.com",
+            "shipping_address": "789 Pine Rd, Austin, TX 78701",
+            "status": "paid",
+            "subtotal": 104.97,
+            "tax": 8.40,
+            "shipping_cost": 0.0,
+            "total": 113.37,
+            "payment_method": "card",
+            "payment_status": "paid",
+            "items": [
+                {"product_id": 2, "seller_id": 1, "product_name": "Ultra-Slim Laptop Stand", "quantity": 1, "unit_price": 49.99, "line_total": 49.99},
+                {"product_id": 10, "seller_id": 4, "product_name": "Smart Kitchen Scale", "quantity": 1, "unit_price": 29.99, "line_total": 29.99},
+                {"product_id": 8, "seller_id": 3, "product_name": "Premium Cotton T-Shirt", "quantity": 1, "unit_price": 24.99, "line_total": 24.99}
+            ]
+        }
+    ]
+}
