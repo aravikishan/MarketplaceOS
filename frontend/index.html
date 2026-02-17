@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketplaceOS</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#/" class="nav-brand">
+                <span class="brand-icon">&#128722;</span>
+                MarketplaceOS
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#/" class="nav-link" data-route="home">Home</a>
+                <a href="#/products" class="nav-link" data-route="products">Products</a>
+                <a href="#/sellers" class="nav-link" data-route="sellers">Sellers</a>
+                <a href="#/orders" class="nav-link" data-route="orders">Orders</a>
+            </div>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="globalSearch" placeholder="Search products..." class="search-input">
+                </div>
+                <button class="cart-btn" id="cartToggle">
+                    <span class="cart-icon">&#128722;</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your cart is empty</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+            <button class="btn btn-outline btn-block" id="clearCartBtn">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="app">
+        <div class="loading-spinner">Loading...</div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>MarketplaceOS</h4>
+                <p>Your one-stop e-commerce marketplace backend platform.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#/">Home</a>
+                <a href="#/products">Products</a>
+                <a href="#/sellers">Sellers</a>
+            </div>
+            <div class="footer-section">
+                <h4>Platform</h4>
+                <a href="#/orders">Orders</a>
+                <a href="/api/health">API Health</a>
+                <a href="/api/dashboard/stats">Dashboard API</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MarketplaceOS. Built with Flask + SQLite.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
