@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  marketplaceos:
+    build: .
+    container_name: marketplaceos
+    ports:
+      - "8021:8021"
+    environment:
+      - MARKETPLACEOS_PORT=8021
+      - MARKETPLACEOS_DEBUG=false
+      - SECRET_KEY=change-me-in-production
+    volumes:
+      - marketplaceos_data:/app/instance
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8021/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  marketplaceos_data:
+    driver: local
